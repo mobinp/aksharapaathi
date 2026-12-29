@@ -48,6 +48,11 @@ body{margin:0;color:var(--ink);background:#fff;font-family:'Noto Sans Malayalam'
 .listing-heading{display:flex;align-items:baseline;justify-content:space-between;margin:8px 0 14px}
 .listing-heading h2{font-size:22px;margin:0;color:#780b3c}
 .listing-heading span{font-size:12px;color:#8a747d}
+.listing-tools{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.list-search-label{color:#78636c;font-size:13px;font-weight:600;white-space:nowrap}
+.list-search{width:min(100%,380px);height:42px;padding:8px 13px;border:1px solid #e4d2d0;border-radius:10px;background:#fff;color:var(--ink);font:400 14px 'Noto Sans Malayalam',system-ui,sans-serif;outline:none}
+.list-search:focus{border-color:var(--wine);box-shadow:0 0 0 3px #780b3c18}
+.list-empty{width:100%;margin:8px 0;padding:22px;text-align:center;color:#78636c;background:#fcf7f5;border-radius:12px}
 .listing-stack{display:flex;flex-direction:column;gap:10px}
 .listing-card{display:grid;grid-template-columns:160px minmax(0,1fr);align-items:center;gap:20px;padding:11px 14px;background:#fff;border:1px solid #eadfdb;border-radius:15px;box-shadow:0 2px 8px #3615090c}
 .listing-cover{display:block;width:160px;height:124px;object-fit:cover;border-radius:10px;background:linear-gradient(145deg,#ead7ba,#b77b66)}
@@ -63,11 +68,12 @@ body{margin:0;color:var(--ink);background:#fff;font-family:'Noto Sans Malayalam'
 .listing-details summary span{font-size:18px;margin-left:5px}
 .listing-details[open] summary span{display:inline-block;transform:rotate(90deg)}
 .listing-details>p{white-space:pre-line;font-size:14px;line-height:1.75;margin:9px 0 0;padding-top:9px;border-top:1px solid #f0e3e4}
-.pagination{display:flex;justify-content:center;align-items:center;gap:7px;margin:18px 0 0}
+.pagination{display:flex;justify-content:flex-end;align-items:center;gap:7px;margin:18px 0 0}
+.pagination-top{margin:0 0 10px}
 .page-number{width:36px;height:36px;border:0;border-radius:9px;background:#faf5f2;color:#241a1e;font:600 14px system-ui,sans-serif;cursor:pointer}
 .page-number.current{background:#780b3c;color:#fff}
 .listing-shell+footer,footer a{color:#780b3c}
-@media(max-width:760px){.listing-banner{min-height:138px;padding:20px 18px;background-position:65% center}.listing-banner:before{background:linear-gradient(90deg,#fff8eef2 0%,#fff8eed6 72%,#fff8ee55 100%)}.listing-banner-inner{gap:12px}.listing-banner-icon{font-size:34px}.listing-banner h1{font-size:23px}.listing-banner p{font-size:13px;max-width:280px}.listing-shell{padding:4px 15px 22px}.breadcrumbs{min-height:38px;font-size:12px}.listing-heading{margin:8px 0 11px}.listing-heading h2{font-size:19px}.listing-heading span{font-size:11px}.listing-stack{gap:9px}.listing-card{grid-template-columns:88px minmax(0,1fr);align-items:start;gap:10px;padding:8px;border-radius:12px}.listing-cover{width:88px;height:108px;border-radius:8px}.listing-copy h2{font-size:15px;line-height:1.4}.listing-date,.listing-author{font-size:11px}.listing-excerpt{font-size:12px;line-height:1.5;-webkit-line-clamp:3}.listing-details{margin-top:6px}.listing-details summary{font-size:12px}.listing-details>p{font-size:12px;line-height:1.7}.pagination{margin-top:14px}.page-number{width:32px;height:32px}}
+@media(max-width:760px){.listing-banner{min-height:138px;padding:20px 18px;background-position:65% center}.listing-banner:before{background:linear-gradient(90deg,#fff8eef2 0%,#fff8eed6 72%,#fff8ee55 100%)}.listing-banner-inner{gap:12px}.listing-banner-icon{font-size:34px}.listing-banner h1{font-size:23px}.listing-banner p{font-size:13px;max-width:280px}.listing-shell{padding:4px 15px 22px}.breadcrumbs{min-height:38px;font-size:12px}.listing-heading{margin:8px 0 11px}.listing-heading h2{font-size:19px}.listing-heading span{font-size:11px}.listing-tools{align-items:stretch;flex-direction:column;gap:5px;margin-bottom:11px}.list-search-label{font-size:12px}.list-search{width:100%;height:40px;font-size:13px}.listing-stack{gap:9px}.listing-card{grid-template-columns:88px minmax(0,1fr);align-items:start;gap:10px;padding:8px;border-radius:12px}.listing-cover{width:88px;height:108px;border-radius:8px}.listing-copy h2{font-size:15px;line-height:1.4}.listing-date,.listing-author{font-size:11px}.listing-excerpt{font-size:12px;line-height:1.5;-webkit-line-clamp:3}.listing-details{margin-top:6px}.listing-details summary{font-size:12px}.listing-details>p{font-size:12px;line-height:1.7}.pagination{margin-top:14px}.page-number{width:32px;height:32px}}
 @media(max-width:760px){.story-list-banner{background-position:right center;background-size:auto 100%}}
 .listing-banner{background-repeat:no-repeat;background-size:auto 100%;background-position:right center}
 .story-list-banner{background-position:center center}
