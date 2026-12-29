@@ -104,3 +104,12 @@ body{margin:0;color:var(--ink);background:#fff;font-family:'Noto Sans Malayalam'
 .listing-details-link span,.review-detail-link span{font-size:18px}
 .listing-details-link:hover,.review-detail-link:hover{text-decoration:underline}
 @media(max-width:760px){.listing-banner{width:calc(100% - 18px)}.article-shell{padding:0 16px 22px}.detail-category-banner{min-height:114px}.article-heading{padding:13px 0 11px}.article-heading h1{font-size:25px}.article-meta{gap:7px;font-size:12px}.review-detail-layout{grid-template-columns:1fr;gap:13px}.review-article-image{width:100%;max-height:390px}.story-article-image{max-height:430px;margin-top:2px}.article-body{font-size:14px;line-height:1.8}.article-body p{margin-bottom:13px}.article-share{margin-top:13px;padding:12px 0;font-size:12px}.article-prev-next{padding:12px 10px;gap:10px}.article-prev-next a+ a{padding-left:10px}.article-prev-next a span{font-size:11px}.article-prev-next a strong{font-size:13px}.listing-details-link,.review-detail-link{font-size:12px}}
+.contact-shell{padding-top:0;padding-bottom:34px}
+.contact-card{max-width:880px;margin:14px auto 0;padding:28px 32px;background:linear-gradient(125deg,#fcf2f3,#fffaf6);border:1px solid #f0dfdc;border-radius:18px;box-shadow:0 5px 18px #3615090d}
+.contact-card h2{margin:0 0 12px;color:var(--wine);font-size:25px}
+.contact-card>p{margin:0;font-size:16px;line-height:1.9;text-align:justify}
+.contact-links{margin-top:22px;padding-top:14px;border-top:1px solid #e8c8d0}
+.contact-links p{margin:7px 0;font-size:15px;overflow-wrap:anywhere}
+.contact-links strong{color:var(--wine)}
+.contact-links a{color:var(--wine);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.contact-shell{padding-bottom:22px}.contact-card{margin-top:10px;padding:18px 16px;border-radius:14px}.contact-card h2{font-size:20px;margin-bottom:8px}.contact-card>p{font-size:14px;line-height:1.8}.contact-links{margin-top:16px;padding-top:10px}.contact-links p{font-size:13px}}
